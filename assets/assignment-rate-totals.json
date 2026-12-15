@@ -1,0 +1,174 @@
+{
+  "definition": "Assigned / all selected observations in the active calendar-year period; includes unmatched and insufficient-location records in denominator. Parking preserves saved summons deduplication.",
+  "annual_observations": {
+    "crashes": {
+      "2020": 112924,
+      "2021": 110558,
+      "2022": 103888,
+      "2023": 96608,
+      "2024": 91317,
+      "2025": 85560,
+      "2026": 79524
+    },
+    "parking": {
+      "2020": 724535,
+      "2021": 753493,
+      "2022": 683766,
+      "2023": 635508,
+      "2024": 624290,
+      "2025": 591235,
+      "2026": 498096
+    },
+    "311": {
+      "2020": 202658,
+      "2021": 217638,
+      "2022": 230874,
+      "2023": 182031,
+      "2024": 198489,
+      "2025": 219284,
+      "2026": 329064
+    }
+  },
+  "periods": {
+    "2020": {
+      "crashes": {
+        "observations": 680379,
+        "assigned": 542392,
+        "assignment_percent": 79.71909773817241
+      },
+      "parking": {
+        "observations": 4510923,
+        "assigned": 3813052,
+        "assignment_percent": 84.52930808173849
+      },
+      "311": {
+        "observations": 1580038,
+        "assigned": 1356154,
+        "assignment_percent": 85.83046736850632
+      }
+    },
+    "2021": {
+      "crashes": {
+        "observations": 567455,
+        "assigned": 455757,
+        "assignment_percent": 80.31597219162752
+      },
+      "parking": {
+        "observations": 3786388,
+        "assigned": 3199643,
+        "assignment_percent": 84.50383320462667
+      },
+      "311": {
+        "observations": 1377380,
+        "assigned": 1204973,
+        "assignment_percent": 87.48297492340531
+      }
+    },
+    "2022": {
+      "crashes": {
+        "observations": 456897,
+        "assigned": 372461,
+        "assignment_percent": 81.51968605615708
+      },
+      "parking": {
+        "observations": 3032895,
+        "assigned": 2561530,
+        "assignment_percent": 84.45824863702832
+      },
+      "311": {
+        "observations": 1159742,
+        "assigned": 1036389,
+        "assignment_percent": 89.3637550420697
+      }
+    },
+    "2023": {
+      "crashes": {
+        "observations": 353009,
+        "assigned": 295008,
+        "assignment_percent": 83.56954071992499
+      },
+      "parking": {
+        "observations": 2349129,
+        "assigned": 1981379,
+        "assignment_percent": 84.34526158418716
+      },
+      "311": {
+        "observations": 928868,
+        "assigned": 828513,
+        "assignment_percent": 89.19598909640551
+      }
+    },
+    "2024": {
+      "crashes": {
+        "observations": 256401,
+        "assigned": 219724,
+        "assignment_percent": 85.69545360587517
+      },
+      "parking": {
+        "observations": 1713621,
+        "assigned": 1442663,
+        "assignment_percent": 84.1879855580668
+      },
+      "311": {
+        "observations": 746837,
+        "assigned": 665952,
+        "assignment_percent": 89.16965817172957
+      }
+    },
+    "2025": {
+      "crashes": {
+        "observations": 165084,
+        "assigned": 145368,
+        "assignment_percent": 88.05698916915024
+      },
+      "parking": {
+        "observations": 1089331,
+        "assigned": 914169,
+        "assignment_percent": 83.92022259533604
+      },
+      "311": {
+        "observations": 548348,
+        "assigned": 488716,
+        "assignment_percent": 89.12515409922166
+      }
+    },
+    "2026": {
+      "crashes": {
+        "observations": 79524,
+        "assigned": 68121,
+        "assignment_percent": 85.66093254866456
+      },
+      "parking": {
+        "observations": 498096,
+        "assigned": 416827,
+        "assignment_percent": 83.68406893450259
+      },
+      "311": {
+        "observations": 329064,
+        "assigned": 290746,
+        "assignment_percent": 88.35545668927625
+      }
+    }
+  },
+  "sources": {
+    "crashes": "calendar_year_counts/summary.json: annual_observation_totals",
+    "parking": [
+      "parking_counts/FY2020_p7t3-5i9s/parking_assignment_audit.csv",
+      "parking_counts/FY2021_kvfd-bves/parking_assignment_audit.csv",
+      "parking_counts/FY2022_7mxj-7a6y/parking_assignment_audit.csv",
+      "parking_counts/FY2023_869v-vr48/parking_assignment_audit.csv",
+      "parking_counts/FY2024_8zf9-spf8/parking_assignment_audit.csv",
+      "parking_counts/FY2025_m5vz-tzqv/parking_assignment_audit.csv",
+      "parking_counts/FY2026_9mwx-gamw/parking_assignment_audit.csv",
+      "parking_counts/FY2027_pvqr-7yc4/parking_assignment_audit.csv"
+    ],
+    "311": [
+      "311_counts/2020_present/assignment_audit.csv"
+    ]
+  },
+  "parking_duplicate_rows_excluded": 1,
+  "observations_outside_2020_2026": {
+    "parking": 543823,
+    "311": 0
+  }
+}

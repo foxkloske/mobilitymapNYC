@@ -1,0 +1,524 @@
+{
+  "periods": {
+    "2020": {
+      "filename": "tooltip-lookups-2020-2026.json.gz",
+      "bytes": 3310903,
+      "end_year": 2026,
+      "datasets": {
+        "crashes": {
+          "CorridorID": {
+            "total": 83635,
+            "units": 54,
+            "positive_units": 52,
+            "zero_units": 2,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 169420,
+            "units": 88654,
+            "positive_units": 42609,
+            "zero_units": 46045,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 289337,
+            "units": 42891,
+            "positive_units": 32660,
+            "zero_units": 10231,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "parking": {
+          "GenericID": {
+            "total": 3290615,
+            "units": 88654,
+            "positive_units": 46222,
+            "zero_units": 42432,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 522437,
+            "units": 42891,
+            "positive_units": 23635,
+            "zero_units": 19256,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "311": {
+          "CorridorID": {
+            "total": 28204,
+            "units": 54,
+            "positive_units": 34,
+            "zero_units": 20,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 666365,
+            "units": 88654,
+            "positive_units": 66282,
+            "zero_units": 22372,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 661585,
+            "units": 42891,
+            "positive_units": 38033,
+            "zero_units": 4858,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        }
+      }
+    },
+    "2021": {
+      "filename": "tooltip-lookups-2021-2026.json.gz",
+      "bytes": 3188297,
+      "end_year": 2026,
+      "datasets": {
+        "crashes": {
+          "CorridorID": {
+            "total": 68252,
+            "units": 54,
+            "positive_units": 52,
+            "zero_units": 2,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 142258,
+            "units": 88654,
+            "positive_units": 40097,
+            "zero_units": 48557,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 245247,
+            "units": 42891,
+            "positive_units": 31804,
+            "zero_units": 11087,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "parking": {
+          "GenericID": {
+            "total": 2749956,
+            "units": 88654,
+            "positive_units": 44290,
+            "zero_units": 44364,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 449687,
+            "units": 42891,
+            "positive_units": 23011,
+            "zero_units": 19880,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "311": {
+          "CorridorID": {
+            "total": 25649,
+            "units": 54,
+            "positive_units": 33,
+            "zero_units": 21,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 583411,
+            "units": 88654,
+            "positive_units": 64312,
+            "zero_units": 24342,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 595913,
+            "units": 42891,
+            "positive_units": 37509,
+            "zero_units": 5382,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        }
+      }
+    },
+    "2022": {
+      "filename": "tooltip-lookups-2022-2026.json.gz",
+      "bytes": 3045416,
+      "end_year": 2026,
+      "datasets": {
+        "crashes": {
+          "CorridorID": {
+            "total": 53748,
+            "units": 54,
+            "positive_units": 52,
+            "zero_units": 2,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 115345,
+            "units": 88654,
+            "positive_units": 37019,
+            "zero_units": 51635,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 203368,
+            "units": 42891,
+            "positive_units": 30622,
+            "zero_units": 12269,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "parking": {
+          "GenericID": {
+            "total": 2201573,
+            "units": 88654,
+            "positive_units": 42105,
+            "zero_units": 46549,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 359957,
+            "units": 42891,
+            "positive_units": 22119,
+            "zero_units": 20772,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "311": {
+          "CorridorID": {
+            "total": 21818,
+            "units": 54,
+            "positive_units": 33,
+            "zero_units": 21,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 495766,
+            "units": 88654,
+            "positive_units": 62120,
+            "zero_units": 26534,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 518805,
+            "units": 42891,
+            "positive_units": 36610,
+            "zero_units": 6281,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        }
+      }
+    },
+    "2023": {
+      "filename": "tooltip-lookups-2023-2026.json.gz",
+      "bytes": 2879128,
+      "end_year": 2026,
+      "datasets": {
+        "crashes": {
+          "CorridorID": {
+            "total": 40602,
+            "units": 54,
+            "positive_units": 52,
+            "zero_units": 2,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 90489,
+            "units": 88654,
+            "positive_units": 33444,
+            "zero_units": 55210,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 163917,
+            "units": 42891,
+            "positive_units": 29218,
+            "zero_units": 13673,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "parking": {
+          "GenericID": {
+            "total": 1705133,
+            "units": 88654,
+            "positive_units": 39766,
+            "zero_units": 48888,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 276246,
+            "units": 42891,
+            "positive_units": 21133,
+            "zero_units": 21758,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "311": {
+          "CorridorID": {
+            "total": 17429,
+            "units": 54,
+            "positive_units": 33,
+            "zero_units": 21,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 405471,
+            "units": 88654,
+            "positive_units": 59325,
+            "zero_units": 29329,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 405613,
+            "units": 42891,
+            "positive_units": 35199,
+            "zero_units": 7692,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        }
+      }
+    },
+    "2024": {
+      "filename": "tooltip-lookups-2024-2026.json.gz",
+      "bytes": 2704616,
+      "end_year": 2026,
+      "datasets": {
+        "crashes": {
+          "CorridorID": {
+            "total": 28708,
+            "units": 54,
+            "positive_units": 51,
+            "zero_units": 3,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 66059,
+            "units": 88654,
+            "positive_units": 28653,
+            "zero_units": 60001,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 124957,
+            "units": 42891,
+            "positive_units": 27280,
+            "zero_units": 15611,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "parking": {
+          "GenericID": {
+            "total": 1241464,
+            "units": 88654,
+            "positive_units": 36749,
+            "zero_units": 51905,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 201199,
+            "units": 42891,
+            "positive_units": 19847,
+            "zero_units": 23044,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "311": {
+          "CorridorID": {
+            "total": 14161,
+            "units": 54,
+            "positive_units": 32,
+            "zero_units": 22,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 331865,
+            "units": 88654,
+            "positive_units": 56210,
+            "zero_units": 32444,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 319926,
+            "units": 42891,
+            "positive_units": 33613,
+            "zero_units": 9278,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        }
+      }
+    },
+    "2025": {
+      "filename": "tooltip-lookups-2025-2026.json.gz",
+      "bytes": 2474826,
+      "end_year": 2026,
+      "datasets": {
+        "crashes": {
+          "CorridorID": {
+            "total": 17716,
+            "units": 54,
+            "positive_units": 51,
+            "zero_units": 3,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 42808,
+            "units": 88654,
+            "positive_units": 22370,
+            "zero_units": 66284,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 84844,
+            "units": 42891,
+            "positive_units": 24159,
+            "zero_units": 18732,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "parking": {
+          "GenericID": {
+            "total": 784394,
+            "units": 88654,
+            "positive_units": 32708,
+            "zero_units": 55946,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 129775,
+            "units": 42891,
+            "positive_units": 17999,
+            "zero_units": 24892,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "311": {
+          "CorridorID": {
+            "total": 10365,
+            "units": 54,
+            "positive_units": 31,
+            "zero_units": 23,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 248028,
+            "units": 88654,
+            "positive_units": 51662,
+            "zero_units": 36992,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 230323,
+            "units": 42891,
+            "positive_units": 31344,
+            "zero_units": 11547,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        }
+      }
+    },
+    "2026": {
+      "filename": "tooltip-lookups-2026-2026.json.gz",
+      "bytes": 2124328,
+      "end_year": 2026,
+      "datasets": {
+        "crashes": {
+          "CorridorID": {
+            "total": 8427,
+            "units": 54,
+            "positive_units": 46,
+            "zero_units": 8,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 21024,
+            "units": 88654,
+            "positive_units": 14010,
+            "zero_units": 74644,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 38670,
+            "units": 42891,
+            "positive_units": 17111,
+            "zero_units": 25780,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "parking": {
+          "GenericID": {
+            "total": 354434,
+            "units": 88654,
+            "positive_units": 25798,
+            "zero_units": 62856,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 62393,
+            "units": 42891,
+            "positive_units": 14346,
+            "zero_units": 28545,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        },
+        "311": {
+          "CorridorID": {
+            "total": 6645,
+            "units": 54,
+            "positive_units": 31,
+            "zero_units": 23,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "GenericID": {
+            "total": 151701,
+            "units": 88654,
+            "positive_units": 43168,
+            "zero_units": 45486,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          },
+          "NODEID": {
+            "total": 132400,
+            "units": 42891,
+            "positive_units": 26699,
+            "zero_units": 16192,
+            "reconciliation": "Passed at every unit, against annual totals and categories"
+          }
+        }
+      }
+    }
+  },
+  "excluded_outside_2020_2026": {
+    "crashes": 0,
+    "parking": 5,
+    "311": 0
+  },
+  "ranking": "Positive units only, separately by period/dataset/unit type; 100*(minimum rank-1)/(positive units-1); single positive unit=0.",
+  "measurement": {
+    "parking_corridors": "Not measured: Parking fields absent, not zero.",
+    "missing_genericid_display_pieces": "Preserved compatibility IDs with no unit rank; gray #999999, excluded from unit populations.",
+    "zeros": "Retained, percentile null, zero color #44ce1b; frontend may omit empty sections."
+  },
+  "coverage": {
+    "sparse_counts": "Absent rows mean zero only within dataset coverage; use inventory to expand.",
+    "parking_corridors": "Not measured, not zero.",
+    "categories": "Crash location category; parking violation code plus separate six-category display table; 311 exact complaint_type.",
+    "coverage": "Min/max dates are observed snapshot coverage, not a guarantee of complete calendar years. Parking FY2020 includes 2019, excluded here."
+  },
+  "source_date_ranges": {
+    "crashes": {
+      "input_date_min": "2020-01-01 00:00:00",
+      "input_date_max": "2026-12-10 00:00:00",
+      "assigned_included_date_min": "2020-01-01 00:00:00",
+      "assigned_included_date_max": "2026-12-10 00:00:00"
+    },
+    "parking": {
+      "input_date_min": "2019-07-01 00:00:00",
+      "input_date_max": "2027-06-29 00:00:00",
+      "assigned_included_date_min": "2020-01-01 00:00:00",
+      "assigned_included_date_max": "2027-06-29 00:00:00"
+    },
+    "311": {
+      "input_date_min": "2020-01-01 00:05:46",
+      "input_date_max": "2026-12-12 01:12:30",
+      "assigned_included_date_min": "2020-01-01 00:05:46",
+      "assigned_included_date_max": "2026-12-12 01:12:30"
+    }
+  }
+}
